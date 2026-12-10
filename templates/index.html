@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CO2</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header"> 
+        <div class="brand">P H I L A R T S</div>
+
+        <p class="tagline">
+            Creative Output 2
+        </p>
+    </header>
+
+
+    <!-- MAIN BOOK CONTAINER -->
+    <main class="book-container">
+
+        <!-- PREVIOUS BUTTON -->
+        <button id="prevBtn"
+                class="nav-button previous"
+                aria-label="Previous pages">
+            &#10094;
+        </button>
+
+
+        <!-- BOOK -->
+        <div class="book" id="book">
+
+            <div class="book-cover"></div>
+
+            <!-- LEFT PAGE -->
+            <section class="page left-page"
+                     id="leftPage">
+            </section>
+
+            <!-- RIGHT PAGE -->
+            <section class="page right-page"
+                     id="rightPage">
+            </section>
+
+            <!-- CENTER BINDING -->
+            <div class="book-spine"></div>
+
+            <!-- ANIMATED FLIPPING PAGE -->
+            <div class="flip-page"
+                 id="flipPage">
+
+                <div class="flip-front"
+                     id="flipFront">
+                </div>
+
+                <div class="flip-back"
+                     id="flipBack">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- NEXT BUTTON -->
+        <button id="nextBtn"
+                class="nav-button next"
+                aria-label="Next pages">
+            &#10095;
+        </button>
+
+    </main>
+
+
+    <!-- FOOTER CONTROLS -->
+    <footer class="controls">
+
+        <div class="page-counter"
+             id="pageCounter">
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-bar"
+                 id="progressBar">
+            </div>
+        </div>
+
+        <button id="fullscreenBtn"
+                class="fullscreen-button">
+            &#x26F6; Full Screen
+        </button>
+
+    </footer>
+
+
+    <!-- LOAD JSON DATA FROM PYTHON -->
+    <script>
+        const BOOK_PAGES = {{ pages | tojson }};
+
+        const IMAGE_PATH = "/images/";
+    </script>
+
+    <!-- JAVASCRIPT -->
+    <script src="/script.js"></script>
+    </script>
+
+</body>
+</html>

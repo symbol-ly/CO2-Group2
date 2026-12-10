@@ -1,0 +1,100 @@
+
+[
+    {
+        "chapter": "A Creative Presentation",
+        "title": "SINING",
+        "subtitle": "Creative Economies in the Philippines",
+        "content": "Turning the pages of Filipino creativity, culture, heritage, and innovation.",
+        "image": "cover.jpg",
+        "layout": "cover"
+    },
+    {
+        "chapter": "Preface",
+        "title": "Welcome to LIKHA",
+        "subtitle": "An Interactive Digital Book",
+        "content": "Discover the stories, traditions, talents, and innovations that shape the creative economy of the Philippines.",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "Chapter I",
+        "title": "The Creative Economy",
+        "subtitle": "Understanding Creativity",
+        "content": "The creative economy involves industries that generate cultural and economic value through creativity, knowledge, talent, and innovation.",
+        "image": "introduction.jpg",
+        "layout": "mixed"
+    },
+    {
+        "chapter": "Chapter I",
+        "title": "Creativity as a Resource",
+        "subtitle": "Beyond Entertainment",
+        "content": "Creative industries provide opportunities for employment, entrepreneurship, cultural preservation, and community development.",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "Chapter II",
+        "title": "Filipino Cultural Heritage",
+        "subtitle": "Tradition and Identity",
+        "content": "Traditional weaving, craftsmanship, storytelling, and performing arts reflect the rich cultural identity of Filipino communities.",
+        "image": "weaving.jpg",
+        "layout": "mixed"
+    },
+    {
+        "chapter": "Chapter II",
+        "title": "Filipino Arts",
+        "subtitle": "Expressions of Creativity",
+        "content": "Filipino artists express their experiences, values, and perspectives through visual arts, literature, music, theater, and film.",
+        "image": "arts.jpg",
+        "layout": "mixed"
+    },
+    {
+        "chapter": "Chapter III",
+        "title": "Digital Creativity",
+        "subtitle": "Innovation and Technology",
+        "content": "Digital media, animation, graphic design, and game development create new opportunities for Filipino creative professionals.",
+        "image": "digital.jpg",
+        "layout": "mixed"
+    },
+    {
+        "chapter": "Chapter III",
+        "title": "Challenges and Opportunities",
+        "subtitle": "The Future of Filipino Creativity",
+        "content": "Supporting local artists, protecting intellectual property, and expanding access to technology can strengthen the Philippine creative economy.",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "Chapter IV",
+        "title": "Our Creative Outputs",
+        "subtitle": "Creativity in Action",
+        "content": "Insert your group's original creative output and its description here.",
+        "image": "output.jpg",
+        "layout": "mixed"
+    },
+    {
+        "chapter": "Final Chapter",
+        "title": "Our Reflection",
+        "subtitle": "The Value of Creativity",
+        "content": "Creativity is not only a source of economic opportunity but also a powerful means of preserving identity, expressing ideas, and empowering communities.",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "Acknowledgment",
+        "title": "Meet the Creators",
+        "subtitle": "Presented by Group Members",
+        "content": "Insert the names of your group members here.",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "The End",
+        "title": "Maraming Salamat!",
+        "subtitle": "Celebrate Filipino Creativity",
+        "content": "Every creative idea begins a new story. Let us continue supporting Filipino talent, culture, and innovation.",
+        "image": "",
+        "layout": "cover"
+    }
+]
+

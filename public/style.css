@@ -1,0 +1,716 @@
+
+/* ========================================
+   GLOBAL SETTINGS
+======================================== */
+
+:root {
+    --paper: #f1e1bc;
+    --paper-light: #f8ebce;
+    --ink: #493426;
+    --gold: #b99758;
+    --leather: #663b29;
+    --background: #211a15;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 15px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #594334 0%,
+            #30231c 55%,
+            #17120f 100%
+        );
+
+    color: var(--paper);
+
+    font-family: "Lora", Georgia, serif;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand {
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 12px;
+    color: #e8c98b;
+
+    text-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+.tagline {
+    margin-top: 8px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #c8b18a;
+}
+
+
+/* ========================================
+   BOOK CONTAINER
+======================================== */
+
+.book-container {
+    width: 100%;
+    max-width: 1400px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.book {
+    position: relative;
+
+    width: min(1050px, 78vw);
+    height: clamp(360px, 65vh, 650px);
+
+    display: flex;
+
+    perspective: 2500px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 35px 65px rgba(0, 0, 0, 0.65),
+        0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ========================================
+   LEATHER BOOK COVER
+======================================== */
+
+.book-cover {
+    position: absolute;
+    inset: -12px -14px -15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #88563b,
+            #4b281b
+        );
+
+    border: 3px solid #997347;
+    border-radius: 12px;
+
+    box-shadow:
+        inset 0 0 0 5px #54301f,
+        inset 0 0 0 7px #997347;
+
+    z-index: -1;
+}
+
+
+/* ========================================
+   BOOK PAGES
+======================================== */
+
+.page,
+.flip-front,
+.flip-back {
+    color: var(--ink);
+
+    background-color: var(--paper);
+
+    background-image:
+        radial-gradient(
+            ellipse at center,
+            rgba(255, 255, 255, 0.35),
+            rgba(130, 87, 36, 0.12)
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(110, 80, 40, 0.025) 4px
+        );
+
+    overflow: hidden;
+}
+
+.page {
+    position: relative;
+
+    width: 50%;
+    height: 100%;
+
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.left-page {
+    border-radius: 5px 0 0 5px;
+
+    box-shadow:
+        inset -25px 0 35px -25px
+        rgba(62, 35, 16, 0.65),
+
+        -4px 3px 0 #c5ab7d,
+        -7px 6px 0 #ae946b;
+}
+
+.right-page {
+    border-radius: 0 5px 5px 0;
+
+    box-shadow:
+        inset 25px 0 35px -25px
+        rgba(62, 35, 16, 0.65),
+
+        4px 3px 0 #c5ab7d,
+        7px 6px 0 #ae946b;
+}
+
+
+/* ========================================
+   CENTER BOOK SPINE
+======================================== */
+
+.book-spine {
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 50%;
+
+    width: 24px;
+
+    transform: translateX(-50%);
+
+    background:
+        linear-gradient(
+            to right,
+            transparent,
+            rgba(65, 38, 20, 0.23),
+            rgba(65, 38, 20, 0.32),
+            transparent
+        );
+
+    pointer-events: none;
+
+    z-index: 2;
+}
+
+
+/* ========================================
+   PAGE CONTENT
+======================================== */
+
+.page-content {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 18px;
+
+    border: 1px solid rgba(155, 117, 65, 0.45);
+
+    overflow: hidden;
+}
+
+.page-body {
+    flex: 1;
+    min-height: 0;
+
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+    scrollbar-color: #b99a6b transparent;
+}
+
+.chapter {
+    text-align: center;
+
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+    color: #947044;
+
+    margin-bottom: 15px;
+}
+
+.page-title {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: clamp(20px, 2.4vw, 34px);
+    line-height: 1.2;
+
+    text-align: center;
+
+    color: #573a26;
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: clamp(11px, 1.1vw, 15px);
+    font-style: italic;
+
+    text-align: center;
+    color: #876a49;
+
+    margin-bottom: 15px;
+}
+
+.ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    color: #aa854c;
+
+    margin: 10px 0 20px;
+}
+
+.ornament::before,
+.ornament::after {
+    content: "";
+
+    width: 25%;
+    height: 1px;
+
+    background: #b99a6b;
+}
+
+.page-text {
+    font-size: clamp(12px, 1.2vw, 16px);
+    line-height: 1.9;
+
+    text-align: justify;
+
+    white-space: pre-line;
+}
+
+.page-number {
+    margin-top: 12px;
+
+    text-align: center;
+    font-size: 12px;
+
+    color: #98754d;
+}
+
+
+/* ========================================
+   IMAGES
+======================================== */
+
+.image-frame {
+    position: relative;
+
+    width: 100%;
+    height: clamp(100px, 24vh, 220px);
+
+    padding: 5px;
+
+    border: 1px solid #b99a6b;
+
+    margin: 0 auto 18px;
+
+    background: #dfcba3;
+}
+
+.page-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    filter: sepia(12%);
+}
+
+.image-placeholder {
+    display: flex;
+
+    width: 100%;
+    height: 100%;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    text-align: center;
+
+    color: #92754d;
+
+    border: 1px dashed #b99a6b;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   COVER PAGE LAYOUT
+======================================== */
+
+.layout-cover .page-body {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.layout-cover .page-title {
+    font-family: "Cinzel", Georgia, serif;
+
+    font-size: clamp(28px, 4vw, 60px);
+    letter-spacing: 4px;
+}
+
+.layout-cover .page-text {
+    text-align: center;
+    font-style: italic;
+}
+
+.layout-cover .image-frame {
+    height: clamp(100px, 20vh, 180px);
+}
+
+
+/* ========================================
+   TEXT PAGE LAYOUT
+======================================== */
+
+.layout-text .page-body {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.layout-text .page-text::first-letter {
+    float: left;
+
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 48px;
+    line-height: 0.9;
+
+    padding: 5px 7px 0 0;
+
+    color: #865c35;
+}
+
+
+/* ========================================
+   PAGE FLIPPING ANIMATION
+======================================== */
+
+.flip-page {
+    position: absolute;
+
+    top: 0;
+
+    width: 50%;
+    height: 100%;
+
+    transform-style: preserve-3d;
+
+    z-index: 10;
+
+    display: none;
+}
+
+.flip-front,
+.flip-back {
+    position: absolute;
+
+    inset: 0;
+
+    padding: 32px;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    box-shadow:
+        inset 0 0 30px
+        rgba(90, 57, 25, 0.12);
+}
+
+.flip-back {
+    transform: rotateY(180deg);
+}
+
+
+/* FORWARD PAGE TURN */
+
+.flip-page.forward {
+    display: block;
+
+    left: 50%;
+
+    transform-origin: left center;
+
+    animation:
+        turnForward 1s ease-in-out forwards;
+}
+
+@keyframes turnForward {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    100% {
+        transform: rotateY(-180deg);
+    }
+}
+
+
+/* BACKWARD PAGE TURN */
+
+.flip-page.backward {
+    display: block;
+
+    left: 0;
+
+    transform-origin: right center;
+
+    animation:
+        turnBackward 1s ease-in-out forwards;
+}
+
+@keyframes turnBackward {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    100% {
+        transform: rotateY(180deg);
+    }
+}
+
+
+/* ========================================
+   NAVIGATION BUTTONS
+======================================== */
+
+.nav-button {
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    border-radius: 50%;
+
+    border: 1px solid #b99758;
+
+    background:
+        rgba(185, 151, 88, 0.12);
+
+    color: #e8c98b;
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.nav-button:hover:not(:disabled) {
+    background: #b99758;
+    color: #30231c;
+
+    transform: scale(1.1);
+}
+
+.nav-button:disabled {
+    opacity: 0.25;
+    cursor: default;
+}
+
+
+/* ========================================
+   FOOTER CONTROLS
+======================================== */
+
+.controls {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.page-counter {
+    font-family: "Cinzel", Georgia, serif;
+
+    font-size: 13px;
+    letter-spacing: 3px;
+
+    color: #d7bd91;
+}
+
+.progress-track {
+    width: 180px;
+    height: 3px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border-radius: 5px;
+
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: #b99758;
+
+    transition: width 0.4s ease;
+}
+
+.fullscreen-button {
+    padding: 8px 18px;
+
+    border: 1px solid #98784a;
+    border-radius: 5px;
+
+    background: transparent;
+
+    color: #d7bd91;
+
+    font-family: "Lora", Georgia, serif;
+
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.fullscreen-button:hover {
+    background: rgba(185, 151, 88, 0.15);
+}
+
+button:focus-visible {
+    outline: 3px solid #e8c98b;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .brand {
+        font-size: 26px;
+        letter-spacing: 8px;
+    }
+
+    .tagline {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .book-container {
+        gap: 10px;
+    }
+
+    .book {
+        width: 80vw;
+        height: 60vh;
+        min-height: 360px;
+    }
+
+    .page,
+    .flip-front,
+    .flip-back {
+        padding: 10px;
+    }
+
+    .page-content {
+        padding: 8px;
+    }
+
+    .nav-button {
+        width: 30px;
+        height: 35px;
+
+        font-size: 15px;
+    }
+
+    .chapter {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .page-title {
+        font-size: 18px;
+    }
+
+    .page-text {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .image-frame {
+        height: 100px;
+    }
+
+    .book-cover {
+        inset: -6px;
+    }
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .flip-page.forward,
+    .flip-page.backward {
+        animation-duration: 0.01s;
+    }
+
+    .progress-bar,
+    .nav-button {
+        transition: none;
+    }
+}
