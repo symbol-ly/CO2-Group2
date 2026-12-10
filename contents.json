@@ -65,33 +65,33 @@
     },
     {
         "chapter": "Chapter IV",
-        "title": "Subsectors of Creative Industries",
-        "subtitle": "Creativity in Action",
-        "content": "Insert your group's original creative output and its description here.",
-        "image": "subsystem.gif",
-        "layout": "mixed"
+        "title": "From Growth to Innovation",
+        "subtitle": "From an Economic Liability to an Engine of Progress",
+        "content": "Once viewed primarily through its contribution to employment and revenue, art has evolved into a powerful driver of innovation, social value, and economic prosperity.\n\nIn the Philippines, creativity goes beyond generating income. It inspires new ideas, transforms industries, and creates opportunities for sustainable development.\n\n“Art is not merely a contributor to the economy; it is a catalyst for its transformation.”",
+        "image": "",
+        "layout": "text"
+    },
+    {
+        "chapter": "Chapter IV",
+        "title": "The Continuing Challenge",
+        "subtitle": "Behind the Value of Creativity",
+        "content": "Despite growing recognition of the Philippine creative economy, many Filipino creative workers, particularly freelancers, continue to face unstable employment, limited social protection, and difficulties securing sustainable livelihoods.\n\nBuilding a thriving creative economy requires not only recognizing the value of creative outputs but also protecting, supporting, and empowering the people behind them.\n\n“A nation cannot truly celebrate creativity while neglecting the people who bring it to life.”",
+        "image": "",
+        "layout": "text"
     },
     {
         "chapter": "Final Chapter",
         "title": "Our Reflection",
         "subtitle": "The Value of Creativity",
-        "content": "Creativity is not only a source of economic opportunity but also a powerful means of preserving identity, expressing ideas, and empowering communities.",
-        "image": "",
-        "layout": "text"
-    },
-    {
-        "chapter": "Acknowledgment",
-        "title": "Meet the Creators",
-        "subtitle": "Presented by Group Members",
-        "content": "Insert the names of your group members here.",
+        "content": ".",
         "image": "",
         "layout": "text"
     },
     {
         "chapter": "The End",
         "title": "Maraming Salamat!",
-        "subtitle": "Celebrate Filipino Creativity",
-        "content": "Every creative idea begins a new story. Let us continue supporting Filipino talent, culture, and innovation.",
+        "subtitle": "Presented by Group Members",
+        "content": "Elijah Velasco \n Nicole Eduliantes \n Natasha Arroyo \n Sybil Micarandayo",
         "image": "",
         "layout": "cover"
     }
