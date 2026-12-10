@@ -153,7 +153,7 @@ function createPage(index) {
 
 
 // ========================================
-// DISPLAY CURRENT BOOK PAGES
+// DISPLAY CURRENT BOOK PAGESf
 // ========================================
 
 function renderPages() {
@@ -234,27 +234,50 @@ function finishTurn(targetPage) {
 
 function nextPage() {
 
+    const step = getPageStep();
+
+    // Determine the last valid page index
+    const lastPage = step === 1
+        ? BOOK_PAGES.length - 1
+        : lastSpread;
+
     if (
         isAnimating ||
-        currentPage >= lastSpread
+        currentPage >= lastPage
     ) {
         return;
     }
 
+    const targetPage = Math.min(
+        currentPage + step,
+        lastPage
+    );
+
+    // Mobile: Single-page navigation
+    if (step === 1) {
+
+        currentPage = targetPage;
+
+        renderPages();
+
+        updateControls();
+
+        return;
+    }
+
+    // Desktop: Two-page flipping animation
     isAnimating = true;
 
     updateControls();
 
-    const targetPage = currentPage + 2;
-
     // Front of the turning page:
-    // current right page.
+    // Current right page.
 
     flipFront.innerHTML =
         createPage(currentPage + 1);
 
     // Back of the turning page:
-    // next left page.
+    // Next left page.
 
     flipBack.innerHTML =
         createPage(targetPage);
@@ -296,7 +319,7 @@ function previousPage() {
 
     updateControls();
 
-    const targetPage = currentPage - 2;
+    const targetPage = currentPage += getPageStep();
 
     // Front of the turning page:
     // current left page.
@@ -403,3 +426,7 @@ fullscreenBtn.addEventListener(
 // ========================================
 
 renderPages();
+
+function getPageStep() {
+    return window.innerWidth <= 768 ? 1 : 2;
+}
