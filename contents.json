@@ -1,8 +1,7 @@
-
 [
     {
         "chapter": "A Creative Presentation",
-        "title": "SINING",
+        "title": "",
         "subtitle": "Creative Economies in the Philippines",
         "content": "Turning the pages of Filipino creativity, culture, heritage, and innovation.",
         "image": "cover.jpg",
@@ -10,66 +9,66 @@
     },
     {
         "chapter": "Preface",
-        "title": "Welcome to LIKHA",
-        "subtitle": "An Interactive Digital Book",
-        "content": "Discover the stories, traditions, talents, and innovations that shape the creative economy of the Philippines.",
+        "title": "SINING + ECONOMIYA",
+        "subtitle": "An Interactive Digital Book featuring the relationship between art and the economy.",
+        "content": "Creativity is more than an expression of imagination—it is a source of cultural identity, innovation, livelihood, and economic growth.\n\nThis interactive digital book explores the creative economy of the Philippines, highlighting how Filipino talent, artistic practices, cultural heritage, and technological innovations can transform ideas into valuable products, services, and opportunities.\n\nThrough every page, discover how creativity can preserve our cultural identity, empower communities, and contribute to the nation's economic and social development.",
         "image": "",
         "layout": "text"
     },
     {
         "chapter": "Chapter I",
         "title": "The Creative Economy",
-        "subtitle": "Understanding Creativity",
-        "content": "The creative economy involves industries that generate cultural and economic value through creativity, knowledge, talent, and innovation.",
-        "image": "introduction.jpg",
+        "subtitle": "Understanding Cultural and Economic Value",
+        "content": "The creative economy encompasses activities that transform human imagination, artistic talent, knowledge, and cultural expression into goods and services with both cultural and economic value. \n\nIn the Philippines, traditional weaving, music, filmmaking, literature, and digital arts illustrate how creativity can express cultural identity while generating economic opportunities.",
+        "image": "",
         "layout": "mixed"
     },
     {
         "chapter": "Chapter I",
         "title": "Creativity as a Resource",
-        "subtitle": "Beyond Entertainment",
-        "content": "Creative industries provide opportunities for employment, entrepreneurship, cultural preservation, and community development.",
+        "subtitle": "Beyond Artistic Expression",
+        "content": "Creativity is not limited to producing art or entertainment. It is a valuable resource that stimulates innovation, creates employment, and contributes to social and economic development.\n\nRutten emphasizes that creative talent can influence industries beyond the arts by developing new products, improving services, and addressing societal challenges.\n\nFilipino artists, designers, artisans, and digital creators demonstrate how imagination and cultural knowledge can become sources of livelihood, entrepreneurship, and innovation.",
+        "image": "creativec1.jpg",
+        "layout": "text"
+    },
+    {
+        "chapter": "Chapter II",
+        "title": "Art, Culture, and Economy",
+        "subtitle": "Bridging Artistic and Economic Value",
+        "content": "Art and the economy have historically been viewed as opposing domains. Artistic expression prioritizes creativity and cultural meaning, while economic activities often emphasize profitability and market demand.\n\nHowever, these domains can complement one another. Creative production can generate economic opportunities while maintaining its artistic and cultural significance.",
         "image": "",
         "layout": "text"
     },
     {
         "chapter": "Chapter II",
-        "title": "Filipino Cultural Heritage",
-        "subtitle": "Tradition and Identity",
-        "content": "Traditional weaving, craftsmanship, storytelling, and performing arts reflect the rich cultural identity of Filipino communities.",
-        "image": "weaving.jpg",
-        "layout": "mixed"
-    },
-    {
-        "chapter": "Chapter II",
-        "title": "Filipino Arts",
-        "subtitle": "Expressions of Creativity",
-        "content": "Filipino artists express their experiences, values, and perspectives through visual arts, literature, music, theater, and film.",
-        "image": "arts.jpg",
-        "layout": "mixed"
+        "title": "From Creativity to Commerce",
+        "subtitle": "Transforming Ideas into Economic Value",
+        "content": "Filipino creativity extends beyond artistic expression. Through fashion, filmmaking, music, graphic design, and craftsmanship, creative individuals can transform their ideas into products and services.\n\nThese activities create opportunities for entrepreneurship, employment, and innovation while highlighting the importance of balancing commercial success with artistic integrity.",
+        "image": "",
+        "layout": "text"
     },
     {
         "chapter": "Chapter III",
-        "title": "Digital Creativity",
-        "subtitle": "Innovation and Technology",
-        "content": "Digital media, animation, graphic design, and game development create new opportunities for Filipino creative professionals.",
-        "image": "digital.jpg",
-        "layout": "mixed"
+        "title": "The Creative Industries",
+        "subtitle": "The Three Pillars of the Creative Economy",
+        "content": "The creative industries encompass diverse economic activities that produce goods and services through creative labor and entrepreneurship.\n\nAlthough these subsectors differ in purpose, audiences, and business models, they share the ability to generate value through imagination, meaning, and cultural expression.",
+        "image": "subsystem.gif",
+        "layout": "text"
     },
     {
         "chapter": "Chapter III",
-        "title": "Challenges and Opportunities",
-        "subtitle": "The Future of Filipino Creativity",
-        "content": "Supporting local artists, protecting intellectual property, and expanding access to technology can strengthen the Philippine creative economy.",
+        "title": "The Filipino Creative Landscape",
+        "subtitle": "Creativity Across Industries",
+        "content": "In the Philippines, creative industries take various forms, from traditional craftsmanship and performing arts to filmmaking, animation, music, advertising, and digital design.\n\nThese industries demonstrate how Filipino talent and cultural knowledge can be transformed into valuable products, services, and experiences.",
         "image": "",
         "layout": "text"
     },
     {
         "chapter": "Chapter IV",
-        "title": "Our Creative Outputs",
+        "title": "Subsectors of Creative Industries",
         "subtitle": "Creativity in Action",
         "content": "Insert your group's original creative output and its description here.",
-        "image": "output.jpg",
+        "image": "subsystem.gif",
         "layout": "mixed"
     },
     {
@@ -97,4 +96,3 @@
         "layout": "cover"
     }
 ]
-
