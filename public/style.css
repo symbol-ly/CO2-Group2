@@ -1096,3 +1096,86 @@ button:focus-visible {
         min-width: 0;
     }
 }
+
+
+/* ========================================
+   MOBILE IMAGE OVERLAPPING FIX
+======================================== */
+
+@media (max-width: 768px) {
+
+    .page-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        gap: 16px;
+    }
+
+    /* Prevent content from shrinking */
+
+    .page-body > * {
+        flex-shrink: 0;
+    }
+
+    /* Responsive image container */
+
+    .image-frame {
+        position: relative;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: auto;
+        max-height: none;
+
+        margin: 12px auto;
+        box-sizing: border-box;
+
+        flex-shrink: 0;
+    }
+
+    /* Responsive artwork */
+
+    .page-image {
+        position: static;
+
+        display: block;
+
+        width: auto;
+        height: auto;
+
+        max-width: 85%;
+        max-height: 32dvh;
+
+        object-fit: contain;
+
+        margin: 0 auto;
+        box-sizing: border-box;
+
+        transform: none;
+        flex-shrink: 0;
+    }
+
+    /* Prevent text from overlapping */
+
+    .page-title,
+    .subtitle,
+    .page-text {
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .page-text {
+        margin-top: 12px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+    }
+}
