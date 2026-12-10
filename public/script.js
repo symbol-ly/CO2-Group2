@@ -178,7 +178,7 @@ function updateControls() {
         isAnimating || currentPage === 0;
 
     nextBtn.disabled =
-        isAnimating || currentPage >= lastSpread;
+        isAnimating || currentPage >= getLastPage();
 
     if (totalPages === 0) {
 
@@ -233,13 +233,11 @@ function finishTurn(targetPage) {
 // ========================================
 
 function nextPage() {
-
+    
     const step = getPageStep();
 
     // Determine the last valid page index
-    const lastPage = step === 1
-        ? BOOK_PAGES.length - 1
-        : lastSpread;
+    const lastPage = getLastPage();
 
     if (
         isAnimating ||
@@ -450,4 +448,11 @@ renderPages();
 
 function getPageStep() {
     return window.innerWidth <= 768 ? 1 : 2;
+}
+
+function getLastPage() {
+
+    return getPageStep() === 1
+        ? BOOK_PAGES.length - 1
+        : lastSpread;
 }
