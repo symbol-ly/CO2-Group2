@@ -1056,3 +1056,43 @@ button:focus-visible {
         object-fit: contain;
     }
 }
+
+/* ========================================
+   MOBILE BOOK SPINE FIX
+======================================== */
+
+@media (max-width: 768px) {
+
+    /* Hide the center book spine */
+    .book-spine,
+    .spine,
+    .center-fold,
+    .book-gutter {
+        display: none !important;
+    }
+
+    /* Remove decorative center shadows */
+    .book::before,
+    .book::after {
+        display: none !important;
+    }
+
+    /* Remove inner page shadows */
+    .left-page {
+        box-shadow: none !important;
+        border-right: none !important;
+        background-image: none !important;
+    }
+
+    /* Improve text spacing */
+    .page {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .page-body {
+        width: 100%;
+        min-width: 0;
+    }
+}

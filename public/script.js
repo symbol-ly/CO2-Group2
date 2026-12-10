@@ -310,25 +310,45 @@ function previousPage() {
 
     if (
         isAnimating ||
-        currentPage === 0
+        currentPage <= 0
     ) {
         return;
     }
+
+    const step = getPageStep();
+
+    const targetPage = Math.max(
+        0,
+        currentPage - step
+    );
+
+    // MOBILE: Single-page navigation
+
+    if (step === 1) {
+
+        currentPage = targetPage;
+
+        renderPages();
+
+        updateControls();
+
+        return;
+    }
+
+    // DESKTOP: Two-page flipping animation
 
     isAnimating = true;
 
     updateControls();
 
-    const targetPage = currentPage += getPageStep();
-
     // Front of the turning page:
-    // current left page.
+    // Current left page.
 
     flipFront.innerHTML =
         createPage(currentPage);
 
     // Back of the turning page:
-    // previous right page.
+    // Previous right page.
 
     flipBack.innerHTML =
         createPage(targetPage + 1);
@@ -351,6 +371,7 @@ function previousPage() {
     flipPage.className =
         "flip-page backward";
 }
+
 
 
 // ========================================
