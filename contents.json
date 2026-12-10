@@ -20,7 +20,7 @@
         "title": "The Creative Economy",
         "subtitle": "Understanding Cultural and Economic Value",
         "content": "The creative economy encompasses activities that transform human imagination, artistic talent, knowledge, and cultural expression into goods and services with both cultural and economic value. \n\nIn the Philippines, traditional weaving, music, filmmaking, literature, and digital arts illustrate how creativity can express cultural identity while generating economic opportunities.",
-        "image": "",
+        "image": "digital.jpg",
         "layout": "mixed"
     },
     {
@@ -36,7 +36,7 @@
         "title": "Art, Culture, and Economy",
         "subtitle": "Bridging Artistic and Economic Value",
         "content": "Art and the economy have historically been viewed as opposing domains. Artistic expression prioritizes creativity and cultural meaning, while economic activities often emphasize profitability and market demand.\n\nHowever, these domains can complement one another. Creative production can generate economic opportunities while maintaining its artistic and cultural significance.",
-        "image": "",
+        "image": "FILIPINO ARTS.jpg",
         "layout": "text"
     },
     {
@@ -57,10 +57,10 @@
     },
     {
         "chapter": "Chapter III",
-        "title": "The Filipino Creative Landscape",
-        "subtitle": "Creativity Across Industries",
-        "content": "In the Philippines, creative industries take various forms, from traditional craftsmanship and performing arts to filmmaking, animation, music, advertising, and digital design.\n\nThese industries demonstrate how Filipino talent and cultural knowledge can be transformed into valuable products, services, and experiences.",
-        "image": "",
+        "title": "The Value of Symbolism",
+        "subtitle": "Beyond Material and Function",
+        "content": "What distinguishes creative products from ordinary commodities is the meaning and symbolism embedded within them. Their value is shaped not only by their materials or functions but also by the emotions, experiences, and identities they represent.\n\nFor instance, Filipino traditional textiles are more than pieces of fabric. Their patterns and designs reflect the history, beliefs, and identity of the communities that create them, giving them a distinct cultural and economic significance.",
+        "image": "arts_image.jpg",
         "layout": "text"
     },
     {
